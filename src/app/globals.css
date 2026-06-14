@@ -1,0 +1,141 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0a0a;
+  color: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* GSAP & Animation Utilities */
+.gsap-context {
+  position: relative;
+}
+
+.split-char {
+  display: inline-block;
+  opacity: 0;
+}
+
+.split-word {
+  display: inline-block;
+  margin-right: 0.25em;
+}
+
+.split-line {
+  display: block;
+  line-height: 1.2;
+}
+
+/* Scroll Trigger Markers (dev only) */
+.gsap-marker {
+  position: fixed;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 0, 0, 0.3);
+  z-index: 50;
+  pointer-events: none;
+}
+
+/* Smooth Scroll Container */
+html.lenis {
+  height: auto;
+}
+
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Typography */
+h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff4444;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6666;
+}
+
+/* Selection Color */
+::selection {
+  background-color: #ff4444;
+  color: #ffffff;
+}
+
+/* Transitions */
+a {
+  transition: all 0.3s ease;
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+/* Overflow Hidden for animations */
+.overflow-hidden-animated {
+  overflow: hidden;
+}
+
+/* Red gradient accent */
+.gradient-red {
+  background: linear-gradient(135deg, #ff4444, #ff6666, #ff4444);
+  background-size: 200% 200%;
+}
+
+.gradient-red-hover:hover {
+  background: linear-gradient(135deg, #ff6666, #ff8888, #ff6666);
+}
